@@ -1,0 +1,15 @@
+{
+  "name": "$coolZz.HooD Watch",
+  "short_name": "Watch",
+  "start_url": "/?mode=watch",
+  "display": "standalone",
+  "background_color": "#07080c",
+  "theme_color": "#07080c",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
